@@ -66,3 +66,5 @@ This is v1. It's small, it's a research byproduct, and several results in the da
 are explicitly marked provisional. If something here is wrong, under-specified, or you
 tried to reproduce a result and got something different — that's useful information, not
 an inconvenience. Open an issue.
+
+Note on dimensions: X_traj here is 768D (6 scenes x 128 residualized dims). The TAAI 2026 paper uses a different representation, 448D (7 annual states x 64 raw AlphaEarth dims). They are not directly comparable.
